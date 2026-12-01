@@ -1,0 +1,33 @@
+{
+  "template": "https://github.com/statisticsnorway/ssb-pypitemplate.git",
+  "commit": "9bcf1a4225d41ff99ff3f048568165f38b525daa",
+  "checkout": "2026.11.11",
+  "context": {
+    "cookiecutter": {
+      "project_name": "ssb-libtest24",
+      "package_name": "ssb_libtest24",
+      "friendly_name": "SSB Libtest24",
+      "copyright_owner": "Statistics Norway",
+      "copyright_year": "2026",
+      "author": "Knut Viljar Hilstad",
+      "email": "kut@ssb.no",
+      "github_organization": "statisticsnorway",
+      "version": "0.0.0",
+      "license": "MIT",
+      "development_status": "Development Status :: 4 - Beta",
+      "code_quality_level": "Medium",
+      "dependency_manager_tool": "poetry",
+      "department_number": "",
+      "_copy_without_render": [
+        "*.rst_t"
+      ],
+      "_jinja2_env_vars": {
+        "lstrip_blocks": true,
+        "trim_blocks": true
+      },
+      "_template": "https://github.com/statisticsnorway/ssb-pypitemplate.git",
+      "_commit": "9bcf1a4225d41ff99ff3f048568165f38b525daa"
+    }
+  },
+  "directory": null
+}
